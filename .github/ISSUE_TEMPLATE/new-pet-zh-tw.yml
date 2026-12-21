@@ -1,0 +1,49 @@
+name: 提議新角色（繁體中文）
+description: 製作動畫前，先介紹你想做的角色。請使用適合在工作場合展示的原創或已獲授權的作品。
+title: "[Pet] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提案和 PR 用繁體中文、日文或英文任一種語言即可，無須附上翻譯。
+        可以先用文字分享想法，之後再到這則 Issue 補上靜態設計稿。
+        請只分享自己的原創作品，或已取得改作與公開分享許可的作品。
+        請勿張貼原始參考素材、授權紀錄或私人資訊，也不要重現真實人物的相貌。
+  - type: input
+    id: character
+    attributes:
+      label: 角色名稱與建議的桌寵 ID
+      placeholder: "紙狐狸（paper-fox）"
+    validations:
+      required: true
+  - type: textarea
+    id: concept
+    attributes:
+      label: 外觀與招牌動作
+      description: 請描述角色的輪廓、服裝和一個招牌動作。例如，Codex 等你回覆時，角色會做什麼？
+    validations:
+      required: true
+  - type: textarea
+    id: credit
+    attributes:
+      label: 作者署名、素材來源與授權
+      description: |
+        請填寫作者希望公開使用的署名、作品來源和修改內容。
+        請說明你為何有權改作並以 CC BY-NC 4.0 散布作品。
+        如果還有待確認的部分，請說明缺少哪些許可，先用文字提案即可。
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: 供審查的靜態設計稿
+      description: |
+        準備好後，請附上可公開分享的全身像素圖。
+        請在淺色和深色背景上，分別展示寬 112 像素及原尺寸 192 × 208 像素的效果。
+  - type: checkboxes
+    id: review
+    attributes:
+      label: 開始製作動畫前
+      options:
+        - label: 我會等維護者明確核准靜態設計稿後才開始製作動畫。我了解設計通過審查並不代表已取得公開發表的授權。
+          required: true

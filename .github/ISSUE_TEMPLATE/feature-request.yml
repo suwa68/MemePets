@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest an improvement to a pet, the viewer, tools or documentation.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English, Traditional Chinese or Japanese. One language is enough.
+        For a new character, use the **New pet** form. Keep examples safe for work.
+        Leave out original references, personal details and private project data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Name the pet, tool or guide and explain what gets in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would improve the experience?
+      description: Give an example of what you would expect to see or do.
+    validations:
+      required: true

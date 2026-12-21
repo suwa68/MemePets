@@ -1,3 +1,21 @@
 # INMU Codex Pet
 
-A collection of SFW pixel-art companions for Codex Desktop, inspired by INMU meme culture.
+**English** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
+
+An unofficial collection of SFW pixel-art pets for Codex Desktop, inspired by INMU memes.
+
+| Mac & Windows | Artist | Files |
+| --- | --- | --- |
+| **[Install Yajuu Senpai](docs/install/install.md)** | [suwa68](CONTRIBUTORS.md) | [View pet files](pets/yajuu-senpai/) |
+
+**The Very Serious Programming Club ～The Secret Art of Bug Hunting～**
+
+**Yajuu Senpai (野獣先輩)** waits for your reply on *that* sofa. The moment Codex gets to work, he slips into the blue suit and busts out the INMU KING dance. Then it’s code review time. The Beast’s Glare (野獣の眼光) lands on line 114514.
+
+| Waiting for you | Codex at work | Code review |
+| :---: | :---: | :---: |
+| <img src="previews/yajuu-senpai/waiting.webp" width="112" alt="Wait on the sofa"> | <img src="previews/yajuu-senpai/running.webp" width="112" alt="Dance in a blue suit"> | <img src="previews/yajuu-senpai/review.webp" width="112" alt="Give a sidelong glance"> |
+
+[See all 9 animations](docs/designs/yajuu-senpai/README.md#all-9-animations) · [Developer tools](docs/development-tools/development-tools.md) · [Propose a pet](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet.yml) · [Contribute](CONTRIBUTING.md)
+
+[Code and docs · MIT](LICENSE) · [Artwork · CC BY-NC 4.0](ASSETS-LICENSE.md)

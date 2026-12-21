@@ -1,0 +1,50 @@
+name: New pet (English)
+description: Propose an original or authorized SFW character before starting animation.
+title: "[Pet] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Choose one language for your proposal and PR. English, Traditional Chinese and Japanese are all welcome.
+        Start with an idea. You can add a static design to this issue later.
+        Share only work you created or have permission to adapt and share.
+        Never post original references, permission records or private information.
+        Do not recreate a real person's likeness.
+  - type: input
+    id: character
+    attributes:
+      label: Character name and proposed pet ID
+      placeholder: "Paper Fox (paper-fox)"
+    validations:
+      required: true
+  - type: textarea
+    id: concept
+    attributes:
+      label: Appearance and signature action
+      description: Describe the silhouette, outfit and one gesture that fits a Codex state.
+    validations:
+      required: true
+  - type: textarea
+    id: credit
+    attributes:
+      label: Artist, source and rights
+      description: |
+        Give the artist's public credit, describe the source and list any changes.
+        Explain what permits adaptation and redistribution under CC BY-NC 4.0.
+        If anything is unresolved, describe the gap and keep the proposal text-only.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Static design for review
+      description: |
+        When ready, attach a full-body pixel-art preview cleared for public sharing.
+        Show it at 112 px wide and at 192 × 208 px on light and dark backgrounds.
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Before animation
+      options:
+        - label: I will wait for explicit maintainer approval of the static design before animating. Design approval does not grant publication rights.
+          required: true

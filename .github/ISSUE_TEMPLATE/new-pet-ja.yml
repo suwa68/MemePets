@@ -1,0 +1,50 @@
+name: 新しいペットを提案（日本語）
+description: アニメーション制作の前に、職場でも使える自作または使用許可を得たキャラクターを提案します。
+title: "[Pet] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        日本語・繁体字中国語・英語のいずれか 1 言語で提案できます。
+        まずはアイデアだけでも構いません。静止画のデザインは後からこの Issue に追加できます。
+        共有するのは、自分で制作した作品か、改変と共有の許可を得た作品だけにしてください。
+        元の参考資料、許諾の記録、個人情報や非公開の情報は投稿しないでください。
+        実在の人物の容姿を再現しないでください。
+  - type: input
+    id: character
+    attributes:
+      label: キャラクター名とペット ID の候補
+      placeholder: "折り紙のキツネ (paper-fox)"
+    validations:
+      required: true
+  - type: textarea
+    id: concept
+    attributes:
+      label: 見た目と特徴的な動作
+      description: シルエットや服装に加えて、Codex の状態に合うしぐさを 1 つ説明してください。
+    validations:
+      required: true
+  - type: textarea
+    id: credit
+    attributes:
+      label: 制作者、出典、権利
+      description: |
+        制作者が公開用に指定したクレジットを記載し、作品の出典と変更点を説明してください。
+        CC BY-NC 4.0 の条件で改変と再配布ができる根拠を教えてください。
+        未確認の点があれば、その内容を記載し、文章だけで提案してください。
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: レビュー用の静止画
+      description: |
+        準備ができたら、公開しても問題のない全身のドット絵のプレビューを添付してください。
+        幅 112 ピクセルと原寸の 192 × 208 ピクセルの両方を、明るい背景と暗い背景で見せてください。
+  - type: checkboxes
+    id: review
+    attributes:
+      label: アニメーション制作の前に
+      options:
+        - label: 静止画のデザインについてメンテナーの明確な承認を得てからアニメーション制作を始めます。デザインの承認だけでは、作品を公開する権利は得られません。
+          required: true
