@@ -7,6 +7,8 @@
 /decoded/
 /frames/
 /qa/
+/history/
+*.bundle
 
 # Keep raw art and recordings out of the index, even when misplaced.
 *.[pP][nN][gG]
@@ -24,8 +26,19 @@
 *.webm
 *.zip
 !/pets/*/spritesheet.webp
-!/pets/*/spritesheet.png
-!/previews/*/idle.gif
+!/previews/*/idle.webp
+!/previews/*/running-right.webp
+!/previews/*/running-left.webp
+!/previews/*/waving.webp
+!/previews/*/jumping.webp
+!/previews/*/failed.webp
+!/previews/*/waiting.webp
+!/previews/*/running.webp
+!/previews/*/review.webp
+
+# Screenshots in the developer guides
+!/docs/development-tools/images/sprite-viewer.png
+!/docs/development-tools/images/compare-versions.png
 
 # Development environment
 .venv/
