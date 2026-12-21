@@ -1,0 +1,36 @@
+# Local references, grants, working frames, hatch-pet runs and QA output
+/private/
+/build/
+/output/
+/references/
+/originals/
+/decoded/
+/frames/
+/qa/
+
+# Keep raw art and recordings out of the index, even when misplaced.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.avif
+*.heic
+*.psd
+*.aseprite
+*.mov
+*.mp4
+*.mkv
+*.webm
+*.zip
+!/pets/*/spritesheet.webp
+!/pets/*/spritesheet.png
+!/previews/*/idle.gif
+
+# Development environment
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
