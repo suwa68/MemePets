@@ -10,6 +10,6 @@ Add a row for a new pet and link to its `credits/<pet-id>.json` file. Use the pu
 
 ## Project
 
-[suwa68](https://github.com/suwa68) maintains the collection. The [GitHub contributor list](https://github.com/suwa68/inmu-codex-pet/graphs/contributors) records merged commits. Contributors can also add a short credit here for code, translations, testing or design review, including work done outside Git.
+[suwa68](https://github.com/suwa68) maintains the collection. The [GitHub contributor list](https://github.com/suwa68/MemePets/graphs/contributors) records merged commits. Contributors can also add a short credit here for code, translations, testing or design review, including work done outside Git.
 
 See [how to contribute](CONTRIBUTING.md) and the [artwork terms](ASSETS-LICENSE.md).

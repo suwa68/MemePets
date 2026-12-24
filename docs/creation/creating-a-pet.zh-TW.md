@@ -6,7 +6,7 @@
 
 ## 1. 提議新角色
 
-填寫[新角色提案](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet-zh-tw.yml)，說明招牌動作，並選用尚未使用的 ID。ID 由小寫英文字母或數字組成，單字之間用一個連字號 `-` 分隔。若[美術授權](../../ASSETS-LICENSE.md)還沒確認，先用文字提案。
+填寫[新角色提案](https://github.com/suwa68/MemePets/issues/new?template=new-pet-zh-tw.yml)，說明招牌動作，並選用尚未使用的 ID。ID 由小寫英文字母或數字組成，單字之間用一個連字號 `-` 分隔。若[美術授權](../../ASSETS-LICENSE.md)還沒確認，先用文字提案。
 
 附上可公開審查的[全身靜態設計稿](character-design.zh-TW.md)。**等維護者明確核准後，再開始製作動畫。** 接著[設定開發環境](../contributing/CONTRIBUTING.zh-TW.md#設定開發環境與測試)，建立 `feature/paper-fox` 分支。
 

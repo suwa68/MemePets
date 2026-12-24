@@ -1,4 +1,4 @@
-# INMU Codex Pet
+# MemePets
 
 - Write code and Conventional Commits in English. Keep the root README.md in
   English.

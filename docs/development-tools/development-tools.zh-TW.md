@@ -2,7 +2,7 @@
 
 [回到首頁](../../README.zh-TW.md) · [English](development-tools.md) · **繁體中文** · [日本語](development-tools.ja.md)
 
-[下載整個專案](https://api.github.com/repos/suwa68/inmu-codex-pet/zipball)並解壓縮。打開 `previews` 資料夾，連按兩下其中一個 HTML 檔，就能在瀏覽器使用工具。不用開終端機或架設伺服器，檔案也不會上傳。
+[下載整個專案](https://api.github.com/repos/suwa68/MemePets/zipball)並解壓縮。打開 `previews` 資料夾，連按兩下其中一個 HTML 檔，就能在瀏覽器使用工具。不用開終端機或架設伺服器，檔案也不會上傳。
 
 ## 預覽一份畫稿
 

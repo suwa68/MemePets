@@ -21,7 +21,7 @@ body:
     id: concept
     attributes:
       label: 見た目と特徴的な動作
-      description: シルエットや服装に加えて、Codex の状態に合うしぐさを 1 つ説明してください。
+      description: シルエットや服装に加えて、特徴的なしぐさを 1 つ説明してください。例えば、Codex が返事を待っているとき、ペットは何をしますか？
     validations:
       required: true
   - type: textarea

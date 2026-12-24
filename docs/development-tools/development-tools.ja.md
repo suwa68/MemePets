@@ -2,7 +2,7 @@
 
 [トップに戻る](../../README.ja.md) · [English](development-tools.md) · [繁體中文](development-tools.zh-TW.md) · **日本語**
 
-[プロジェクト全体をダウンロード](https://api.github.com/repos/suwa68/inmu-codex-pet/zipball)して ZIP を展開します。`previews` フォルダーを開き、使いたい HTML ファイルをダブルクリックしてください。ターミナルやサーバーは不要です。画像はブラウザー内で処理され、アップロードされません。
+[プロジェクト全体をダウンロード](https://api.github.com/repos/suwa68/MemePets/zipball)して ZIP を展開します。`previews` フォルダーを開き、使いたい HTML ファイルをダブルクリックしてください。ターミナルやサーバーは不要です。画像はブラウザー内で処理され、アップロードされません。
 
 ## 動きを確認する
 

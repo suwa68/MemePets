@@ -6,7 +6,7 @@ Use your own pet ID in place of `paper-fox`. One language is enough for the prop
 
 ## 1. Propose a character
 
-Open a [new pet issue](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet.yml) with a unique ID (lowercase letters, digits and single hyphens) and a signature gesture. Start with text if [artwork rights](../../ASSETS-LICENSE.md) are unresolved.
+Open a [new pet issue](https://github.com/suwa68/MemePets/issues/new?template=new-pet.yml) with a unique ID (lowercase letters, digits and single hyphens) and a signature gesture. Start with text if [artwork rights](../../ASSETS-LICENSE.md) are unresolved.
 
 Submit a [full-body prototype](character-design.md) cleared for public review. **Wait for explicit maintainer approval before animating.** Then [set up your environment](../../CONTRIBUTING.md#set-up-and-test) and create `feature/paper-fox`.
 

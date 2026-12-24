@@ -2,11 +2,11 @@
 
 [トップに戻る](../../README.ja.md) · [English](../../CONTRIBUTING.md) · [繁體中文](CONTRIBUTING.zh-TW.md) · **日本語**
 
-**日本語・繁体字中国語・英語のいずれか 1 言語で参加できます。** Issue、プルリクエスト（PR）、文書は好きな言語で書けます。マージに翻訳は不要です。[不具合の報告](https://github.com/suwa68/inmu-codex-pet/issues/new?template=bug-report.yml)と[機能の提案](https://github.com/suwa68/inmu-codex-pet/issues/new?template=feature-request.yml)のフォームは英語ですが、回答には 3 言語のどれでも使えます。
+**日本語・繁体字中国語・英語のいずれか 1 言語で参加できます。** Issue、プルリクエスト（PR）、文書は好きな言語で書けます。マージに翻訳は不要です。[不具合の報告](https://github.com/suwa68/MemePets/issues/new?template=bug-report.yml)と[機能の提案](https://github.com/suwa68/MemePets/issues/new?template=feature-request.yml)のフォームは英語ですが、回答には 3 言語のどれでも使えます。
 
 ## 取り組む内容を選ぶ
 
-- **新しいペット**　[提案](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet-ja.yml)は文章だけでも始められます。全身の試作画が承認されてからアニメーションを描きます。[ペットの制作ガイド](../creation/creating-a-pet.ja.md)と[デザインノートのひな形](../designs/README.md#日本語)をご覧ください。
+- **新しいペット**　[提案](https://github.com/suwa68/MemePets/issues/new?template=new-pet-ja.yml)は文章だけでも始められます。全身の試作画が承認されてからアニメーションを描きます。[ペットの制作ガイド](../creation/creating-a-pet.ja.md)と[デザインノートのひな形](../designs/README.md#日本語)をご覧ください。
 - **既存のペット**　[デザインノート](../designs/)を読み、承認済みの絵を描き直す前にご相談ください。元のクレジットを残し、変更点を [`credits/<pet-id>.json`](../creation/creating-a-pet.ja.md#3-制作者のクレジットを記載する) と PR に記載します。
 - **小さな修正や翻訳**　直接 PR を送れます。動作を変更する場合は再現手順かテストを添えてください。
 

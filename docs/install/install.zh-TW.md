@@ -10,7 +10,7 @@
 
 ```text
 請在這台電腦安裝桌寵「野獣先輩」。
-從 https://github.com/suwa68/inmu-codex-pet 的 pets/yajuu-senpai/
+從 https://github.com/suwa68/MemePets 的 pets/yajuu-senpai/
 只下載 pet.json 和 spritesheet.webp，確認兩個檔案都有效。
 放到 Codex 主目錄（CODEX_HOME，預設為 ~/.codex）下的 pets/yajuu-senpai/。
 若已有 yajuu-senpai 資料夾，請保留原本的內容並停止安裝。
@@ -27,7 +27,7 @@
 
 ## 自己複製資料夾
 
-1. [下載 ZIP](https://api.github.com/repos/suwa68/inmu-codex-pet/zipball)。Mac 連按兩下解壓縮，Windows 按右鍵選 **全部解壓縮**。已解壓縮就從第 2 步開始。
+1. [下載 ZIP](https://api.github.com/repos/suwa68/MemePets/zipball)。Mac 連按兩下解壓縮，Windows 按右鍵選 **全部解壓縮**。已解壓縮就從第 2 步開始。
 2. 打開解壓縮後的資料夾，進入 `pets`，複製整個 `yajuu-senpai` 資料夾。如果手上是單一角色的 ZIP，解壓縮後就會看到這個資料夾。
 3. 開啟安裝位置。
    - **Mac** 在 Finder 按 **⌘ + Shift + G**，貼上 `~/.codex`，按 Return。
@@ -50,4 +50,4 @@ pets/
 
 只想暫時隱藏時，輸入 `/pet` 即可。若要移除，先選另一隻桌寵，再把安裝位置裡的 `yajuu-senpai` 移到垃圾桶，保留 `pets` 和其他角色。
 
-[桌寵操作說明](https://learn.chatgpt.com/docs/pets) · [回報安裝問題](https://github.com/suwa68/inmu-codex-pet/issues/new?template=bug-report.yml)
+[桌寵操作說明](https://learn.chatgpt.com/docs/pets) · [回報安裝問題](https://github.com/suwa68/MemePets/issues/new?template=bug-report.yml)
