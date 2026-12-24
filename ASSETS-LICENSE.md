@@ -8,7 +8,7 @@ You may share and adapt this artwork for non-commercial purposes. Give appropria
 
 Use the artist and source information in the pet's [credit file](credits/) and describe any changes. For example, an unchanged copy can use this line.
 
-> [Yajuu Senpai (野獣先輩)](https://github.com/suwa68/inmu-codex-pet/tree/main/pets/yajuu-senpai) by suwa68, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+> [Yajuu Senpai (野獣先輩)](https://github.com/suwa68/MemePets/tree/main/pets/yajuu-senpai) by suwa68, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 
 If you change the animation, add a note such as “Updated the waving gesture by [your name].” For an adaptation contributed here, keep the original artist's credit and describe the edits in the `changes` field of `credits/<pet-id>.json`.
 

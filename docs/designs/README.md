@@ -19,7 +19,7 @@ Optional translations go in the same folder as `README.en.md`, `README.zh-TW.md`
 <details>
 <summary>Optional automatic frame counts and durations</summary>
 
-Write `<!--timing:idle.frames-->0<!--/timing--> frames` in your note. Run `gallery` or `timing-docs` to fill in the number from [`TIMING`](../../scripts/atlas.py). Use `idle.ms` for a full loop or `review.ms:3-4` for frames 03 and 04 together, in milliseconds. Use `loops` and `frames` for the total numbers of animations and frames.
+Write `<!--timing:idle.frames-->0<!--/timing--> frames` in your note. Run `gallery` or `timing-docs` to fill in the number from [`TIMING`](../../scripts/adapters/codex/atlas.py). Use `idle.ms` for a full loop or `review.ms:3-4` for frames 03 and 04 together, in milliseconds. Use `loops` and `frames` for the total numbers of animations and frames.
 
 </details>
 
@@ -42,7 +42,7 @@ Write `<!--timing:idle.frames-->0<!--/timing--> frames` in your note. Run `galle
 <details>
 <summary>選用功能｜自動更新格數與播放時間</summary>
 
-在紀錄中寫入 `<!--timing:idle.frames-->0<!--/timing--> 格`，執行 `gallery` 或 `timing-docs` 就會從 [`TIMING`](../../scripts/atlas.py) 填入格數。把 `idle.frames` 換成 `idle.ms` 可取得一輪的毫秒數，換成 `review.ms:3-4` 可計算第 03、04 格合計的毫秒數。`loops` 和 `frames` 分別代表動作總數和總格數。
+在紀錄中寫入 `<!--timing:idle.frames-->0<!--/timing--> 格`，執行 `gallery` 或 `timing-docs` 就會從 [`TIMING`](../../scripts/adapters/codex/atlas.py) 填入格數。把 `idle.frames` 換成 `idle.ms` 可取得一輪的毫秒數，換成 `review.ms:3-4` 可計算第 03、04 格合計的毫秒數。`loops` 和 `frames` 分別代表動作總數和總格數。
 
 </details>
 
@@ -65,7 +65,7 @@ Write `<!--timing:idle.frames-->0<!--/timing--> frames` in your note. Run `galle
 <details>
 <summary>コマ数と表示時間の自動更新（任意）</summary>
 
-ノートに `<!--timing:idle.frames-->0<!--/timing--> コマ` と書き、`gallery` か `timing-docs` を実行すると、[`TIMING`](../../scripts/atlas.py) からコマ数が入ります。`idle.frames` を `idle.ms` に変えると 1 周の時間、`review.ms:3-4` に変えると 03・04 コマ目の合計時間がミリ秒で入ります。`loops` は動作の総数、`frames` は総コマ数です。
+ノートに `<!--timing:idle.frames-->0<!--/timing--> コマ` と書き、`gallery` か `timing-docs` を実行すると、[`TIMING`](../../scripts/adapters/codex/atlas.py) からコマ数が入ります。`idle.frames` を `idle.ms` に変えると 1 周の時間、`review.ms:3-4` に変えると 03・04 コマ目の合計時間がミリ秒で入ります。`loops` は動作の総数、`frames` は総コマ数です。
 
 </details>
 

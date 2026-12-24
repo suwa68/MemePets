@@ -1,4 +1,4 @@
-"""Offline tools for Codex Desktop pets."""
+"""MemePets offline tools for Codex Desktop."""
 
 import argparse
 import base64
@@ -7,15 +7,16 @@ import re
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from zipfile import ZipFile
 
-from atlas import assemble, read_manifest, validate_package, validate_sheet
-from collection import (
-    ART_LICENSE, LICENSE_URL, collection_pages, preview_asset, viewer_entry, with_viewer_data,
-)
-from contract import timing_updates
-from gallery import write_gallery
-from installation import install, uninstall
+if not __package__:
+    import _bootstrap  # Support direct use from the scripts directory.
+
+from scripts.adapters.codex.atlas import assemble, read_manifest, validate_package, validate_sheet
+from scripts.adapters.codex.contract import timing_updates
+from scripts.adapters.codex.installation import install, uninstall
+from scripts.adapters.codex.package import viewer_entry, write_archive as export_archive
+from scripts.collection import collection_pages, preview_asset, with_viewer_data
+from scripts.gallery import write_gallery
 
 ROOT = Path(__file__).resolve().parents[1]
 OFFLINE_CSP = (
@@ -26,23 +27,8 @@ OFFLINE_CSP = (
 
 
 def write_archive(package: Path) -> Path:
-    """Package the two runtime files and keep artwork credit in the ZIP comment."""
-    if package.resolve() != ROOT / "pets" / package.name:
-        raise ValueError("Export a repository pet to use its published attribution")
-    entry = viewer_entry(ROOT, package)
-    output = ROOT / "output" / f"{package.name}.zip"
-    output.parent.mkdir(exist_ok=True)
-    credit = f"{entry['name']} · {entry['author']} · {ART_LICENSE} · {LICENSE_URL}"
-    if entry.get("changes"):
-        credit += f" · {entry['changes']}"
-    with TemporaryDirectory(dir=output.parent) as temp:
-        candidate = Path(temp) / output.name
-        with ZipFile(candidate, "w") as archive:
-            archive.comment = credit.encode("utf-8")
-            for name in ("spritesheet.webp", "pet.json"):
-                archive.write(package / name, f"{package.name}/{name}")
-        candidate.replace(output)
-    return output
+    """Export the repository pet using its published artwork credit."""
+    return export_archive(ROOT, package)
 
 
 def write_preview(package: Path) -> Path:

@@ -2,15 +2,15 @@
 
 [回到首頁](../../README.zh-TW.md) · [English](../../CONTRIBUTING.md) · **繁體中文** · [日本語](CONTRIBUTING.ja.md)
 
-**用一種語言就能參與。** Issue、Pull Request（PR）和文件可任選繁體中文、日文或英文，翻譯不影響合併。[回報問題](https://github.com/suwa68/inmu-codex-pet/issues/new?template=bug-report.yml)與[建議新功能](https://github.com/suwa68/inmu-codex-pet/issues/new?template=feature-request.yml)的表單雖是英文，也可用這三種語言中的任一種填寫。
+**用一種語言就能參與。** Issue、Pull Request（PR）和文件可任選繁體中文、日文或英文，翻譯不影響合併。[回報問題](https://github.com/suwa68/MemePets/issues/new?template=bug-report.yml)與[建議新功能](https://github.com/suwa68/MemePets/issues/new?template=feature-request.yml)的表單雖是英文，也可用這三種語言中的任一種填寫。
 
 ## 選擇想做的事
 
-- **新增角色**　先[提案](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet-zh-tw.yml)，之後再補上可公開的全身設計稿。等維護者核准後再製作動畫。詳見[製作新桌寵](../creation/creating-a-pet.zh-TW.md)和[設計紀錄範本](../designs/README.md#繁體中文)。
+- **新增角色**　先[提案](https://github.com/suwa68/MemePets/issues/new?template=new-pet-zh-tw.yml)，之後再補上可公開的全身設計稿。等維護者核准後再製作動畫。詳見[製作新桌寵](../creation/creating-a-pet.zh-TW.md)和[設計紀錄範本](../designs/README.md#繁體中文)。
 - **修改現有角色**　先讀[設計紀錄](../designs/)，重畫定稿前請先討論。保留原作者署名，在 [`credits/<pet-id>.json`](../creation/creating-a-pet.zh-TW.md#3-填寫作者署名) 和 PR 中說明修改內容。
 - **小幅修正或翻譯**　可以直接提交 PR。若改變工具行為，請附重現步驟或測試。
 
-用瀏覽器就能[預覽和比較草稿](../development-tools/development-tools.zh-TW.md)，不用開終端機。
+用瀏覽器就能[預覽和比較草稿](../development-tools/development-tools.zh-TW.md)，不用開終端機。想修改工具，可以先了解 [MemePets 如何讀取動畫（英文）](../architecture/README.md)。
 
 ## 授權與署名
 

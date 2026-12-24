@@ -35,7 +35,7 @@ v2 的視線從正上方開始，順時針每次轉動 22.5°，到 (10, 0) 時�
 
 野獸先輩的 `review` 在 (8, 2) 和 (8, 3) 刻意使用同一個表情，讓「野獣の眼光」多停留一會兒。計算格數時，這兩格都要算進去。各動作的細節請看[角色設計紀錄](../designs/yajuu-senpai/README.zh-TW.md)。
 
-修改 [`TIMING`](../../scripts/atlas.py) 後，對每隻桌寵執行 `gallery`，就會一併更新 WebP 動畫、兩個離線工具、各語言的規格表和[設計紀錄中標記的數字](../designs/README.md#繁體中文)。最後執行 `check` 確認同步。若只想更新文件，執行 `.venv/bin/python scripts/pet.py timing-docs` 即可。
+修改 [`TIMING`](../../scripts/adapters/codex/atlas.py) 後，對每隻桌寵執行 `gallery`，就會一併更新 WebP 動畫、兩個離線工具、各語言的規格表和[設計紀錄中標記的數字](../designs/README.md#繁體中文)。最後執行 `check` 確認同步。若只想更新文件，執行 `.venv/bin/python scripts/pet.py timing-docs` 即可。
 
 ## 資料夾結構
 

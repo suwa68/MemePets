@@ -1,73 +1,20 @@
-"""Read public pet credits, build the offline picker and check the collection."""
+"""Build the offline pickers and check the published Codex collection."""
 
 import json
 from pathlib import Path
 
-if __package__:
-    from .atlas import PET_ID, STATES, _unique_keys, animation_spec, read_manifest, validate_package
-    from .gallery import check_gallery
-else:
-    from atlas import PET_ID, STATES, _unique_keys, animation_spec, read_manifest, validate_package
-    from gallery import check_gallery
+if not __package__:
+    import _bootstrap  # Support direct use from the scripts directory.
 
-ART_LICENSE = "CC BY-NC 4.0"
-LICENSE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
+from scripts.adapters.codex.atlas import STATES, animation_spec, validate_package
+from scripts.adapters.codex.package import viewer_entry
+from scripts.core.collection import (
+    ART_LICENSE, DESIGN_FILES, LICENSE_URL, design_files, design_record, read_credit,
+)
+from scripts.gallery import check_gallery
+
 INDEX_TAG = '<script type="application/json" id="pet-list">'
 SPEC_TAG = '<script type="application/json" id="animation-spec">'
-DESIGN_FILES = ("README.md", "README.zh-TW.md", "README.ja.md", "README.en.md")
-
-
-def design_files(root: Path, pet_id: str) -> list[Path]:
-    """Return existing design notes in preference order, without following links."""
-    if not PET_ID.fullmatch(pet_id):
-        raise ValueError(f"Invalid pet ID: {pet_id}")
-    directory = root / "docs/designs" / pet_id
-    candidates = [directory / name for name in DESIGN_FILES]
-    for path in (directory.parent.parent, directory.parent, directory, *candidates):
-        if path.is_symlink():
-            raise ValueError(f"Refusing linked design notes: {path}")
-    return [path for path in candidates if path.is_file()]
-
-
-def design_record(root: Path, pet_id: str) -> Path:
-    """Find the primary design note or one nonempty localized version."""
-    for path in design_files(root, pet_id):
-        if path.read_text(encoding="utf-8-sig").strip():
-            return path
-    directory = root / "docs/designs" / pet_id
-    raise ValueError(f"{directory}: add one non-empty design file ({', '.join(DESIGN_FILES)})")
-
-
-def read_credit(root: Path, pet_id: str) -> dict:
-    """Read the public artwork credit shared by the viewer and runtime ZIP."""
-    if not PET_ID.fullmatch(pet_id):
-        raise ValueError(f"Invalid pet ID: {pet_id}")
-    path = root / "credits" / f"{pet_id}.json"
-    if path.parent.is_symlink() or path.is_symlink() or not path.is_file():
-        raise ValueError(f"Missing or linked artwork credit: {path}")
-    data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_unique_keys)
-    if not isinstance(data, dict) or set(data) - {"changes"} != {"artist", "source", "license"}:
-        raise ValueError(f"{path}: expected artist, source, license and optional changes")
-    for key, value in data.items():
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError(f"{path}: {key} must be non-empty text")
-    if data["license"] != ART_LICENSE:
-        raise ValueError(f"{path}: artwork must use {ART_LICENSE}")
-    return data
-
-
-def viewer_entry(root: Path, package: Path) -> dict:
-    """Keep unrelated local files free of other artists' credits."""
-    manifest = read_manifest(package)
-    entry = {"id": package.name, "name": manifest["displayName"]}
-    if package.resolve() == root / "pets" / package.name:
-        if manifest["spritesheetPath"] != "spritesheet.webp":
-            raise ValueError(f"{package}: published pets require spritesheet.webp")
-        data = read_credit(root, package.name)
-        entry["author"] = data["artist"]
-        if data.get("changes"):
-            entry["changes"] = data["changes"]
-    return entry
 
 
 def preview_asset(path: Path) -> str:

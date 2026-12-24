@@ -10,7 +10,7 @@ Mac・Windows 版の Codex Desktop で使えます。ターミナルは不要で
 
 ```text
 このパソコンにデスクトップペット「野獣先輩」をインストールしてください。
-https://github.com/suwa68/inmu-codex-pet の pets/yajuu-senpai/ から
+https://github.com/suwa68/MemePets の pets/yajuu-senpai/ から
 pet.json と spritesheet.webp だけをダウンロードし、両方のファイルを検証してください。
 保存先は Codex ホーム（CODEX_HOME、通常は ~/.codex）内の pets/yajuu-senpai/ です。
 yajuu-senpai がすでにあれば上書きせずに中止してください。
@@ -28,7 +28,7 @@ yajuu-senpai がすでにあれば上書きせずに中止してください。
 
 ## 自分でフォルダーをコピー
 
-1. [ZIP をダウンロード](https://api.github.com/repos/suwa68/inmu-codex-pet/zipball)します。Mac ではダブルクリック、Windows では右クリックして **すべて展開** を選びます。展開済みなら手順 2 から始めます。
+1. [ZIP をダウンロード](https://api.github.com/repos/suwa68/MemePets/zipball)します。Mac ではダブルクリック、Windows では右クリックして **すべて展開** を選びます。展開済みなら手順 2 から始めます。
 2. 展開したフォルダーの中の `pets` を開き、`yajuu-senpai` フォルダーを丸ごとコピーします。ペット単体の ZIP なら、展開するとすぐに `yajuu-senpai` が見つかります。
 3. コピー先を開きます。
    - **Mac** では Finder で **⌘ + Shift + G** を押し、`~/.codex` を貼り付けて Return を押します。
@@ -51,4 +51,4 @@ pets/
 
 一時的に隠すだけなら `/pet` を使います。削除するには、ほかのペットに切り替えてから、インストール先の `yajuu-senpai` だけをゴミ箱に移します。`pets` フォルダーとほかのペットは残してください。
 
-[ペットの操作方法](https://learn.chatgpt.com/docs/pets) · [インストールの問題を報告](https://github.com/suwa68/inmu-codex-pet/issues/new?template=bug-report.yml)
+[ペットの操作方法](https://learn.chatgpt.com/docs/pets) · [インストールの問題を報告](https://github.com/suwa68/MemePets/issues/new?template=bug-report.yml)

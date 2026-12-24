@@ -1,8 +1,8 @@
-# INMU Codex Pet
+# MemePets
 
 [English](README.md) · **繁體中文** · [日本語](README.ja.md)
 
-這是以 INMU 迷因為主題的非官方 Codex Desktop 像素桌寵合集，所有動作都適合在工作時使用。
+MemePets 是把各地網路迷因做成像素桌寵的非官方專案。所有動作都適合在工作場合播放，第一個支援的平台是 Codex Desktop。
 
 | Mac 與 Windows | 美術 | 檔案 |
 | --- | --- | --- |
@@ -16,6 +16,6 @@
 | :---: | :---: | :---: |
 | <img src="previews/yajuu-senpai/waiting.webp" width="112" alt="坐在沙發上等你"> | <img src="previews/yajuu-senpai/running.webp" width="112" alt="藍西裝 INMU KING"> | <img src="previews/yajuu-senpai/review.webp" width="112" alt="野獣の眼光"> |
 
-[看全部 9 個動作](docs/designs/yajuu-senpai/README.zh-TW.md#全部-9-個動作) · [開發工具](docs/development-tools/development-tools.zh-TW.md) · [提議新角色](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet-zh-tw.yml) · [參與開發](docs/contributing/CONTRIBUTING.zh-TW.md)
+[看全部 9 個動作](docs/designs/yajuu-senpai/README.zh-TW.md#全部-9-個動作) · [開發工具](docs/development-tools/development-tools.zh-TW.md) · [提議新角色](https://github.com/suwa68/MemePets/issues/new?template=new-pet-zh-tw.yml) · [參與開發](docs/contributing/CONTRIBUTING.zh-TW.md)
 
 [程式碼與文件 · MIT](LICENSE) · [美術 · CC BY-NC 4.0](ASSETS-LICENSE.md)

@@ -21,7 +21,7 @@ body:
     id: concept
     attributes:
       label: Appearance and signature action
-      description: Describe the silhouette, outfit and one gesture that fits a Codex state.
+      description: Describe the silhouette, outfit and one signature gesture. For example, what does the pet do while Codex waits for your reply?
     validations:
       required: true
   - type: textarea

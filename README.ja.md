@@ -1,8 +1,8 @@
-# INMU Codex Pet
+# MemePets
 
 [English](README.md) · [繁體中文](README.zh-TW.md) · **日本語**
 
-INMU ネタをモチーフにした、職場でも使える Codex Desktop 向けの非公式ドット絵ペット集です。
+MemePets は、ネットミームをドット絵のデスクトップペットにする非公式プロジェクトです。どのアニメーションも職場で楽しめます。まずは Codex Desktop に対応しています。
 
 | Mac・Windows | 制作者 | ファイル |
 | --- | --- | --- |
@@ -16,6 +16,6 @@ INMU ネタをモチーフにした、職場でも使える Codex Desktop 向け
 | :---: | :---: | :---: |
 | <img src="previews/yajuu-senpai/waiting.webp" width="112" alt="ソファで待機"> | <img src="previews/yajuu-senpai/running.webp" width="112" alt="青いスーツで INMU KING"> | <img src="previews/yajuu-senpai/review.webp" width="112" alt="野獣の眼光"> |
 
-[全9種類の動きを見る](docs/designs/yajuu-senpai/README.ja.md#全9種類の動き) · [開発ツール](docs/development-tools/development-tools.ja.md) · [新しいペットを提案](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet-ja.yml) · [開発に参加](docs/contributing/CONTRIBUTING.ja.md)
+[全9種類の動きを見る](docs/designs/yajuu-senpai/README.ja.md#全9種類の動き) · [開発ツール](docs/development-tools/development-tools.ja.md) · [新しいペットを提案](https://github.com/suwa68/MemePets/issues/new?template=new-pet-ja.yml) · [開発に参加](docs/contributing/CONTRIBUTING.ja.md)
 
 [コードと文書 · MIT](LICENSE) · [イラストとアニメーション · CC BY-NC 4.0](ASSETS-LICENSE.md)

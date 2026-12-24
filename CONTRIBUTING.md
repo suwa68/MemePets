@@ -2,15 +2,15 @@
 
 [Back to the project](README.md) · **English** · [繁體中文](docs/contributing/CONTRIBUTING.zh-TW.md) · [日本語](docs/contributing/CONTRIBUTING.ja.md)
 
-**One language is enough.** Write issues, pull requests (PRs) and documentation in English, Traditional Chinese or Japanese. Merging does not require translations. You can answer the English [bug report](https://github.com/suwa68/inmu-codex-pet/issues/new?template=bug-report.yml) and [feature request](https://github.com/suwa68/inmu-codex-pet/issues/new?template=feature-request.yml) forms in any of the three languages.
+**One language is enough.** Write issues, pull requests (PRs) and documentation in English, Traditional Chinese or Japanese. Merging does not require translations. You can answer the English [bug report](https://github.com/suwa68/MemePets/issues/new?template=bug-report.yml) and [feature request](https://github.com/suwa68/MemePets/issues/new?template=feature-request.yml) forms in any of the three languages.
 
 ## Choose a change
 
-- **New pet.** [Propose a pet](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet.yml) with a description or a public full-body prototype. Wait for approval before animating. See [Creating a pet](docs/creation/creating-a-pet.md) and the [design note template](docs/designs/README.md#english).
+- **New pet.** [Propose a pet](https://github.com/suwa68/MemePets/issues/new?template=new-pet.yml) with a description or a public full-body prototype. Wait for approval before animating. See [Creating a pet](docs/creation/creating-a-pet.md) and the [design note template](docs/designs/README.md#english).
 - **Existing pet.** Read its [design notes](docs/designs/) and discuss changes before redrawing approved art. Keep the original credit and describe edits in [`credits/<pet-id>.json`](docs/creation/creating-a-pet.md#3-credit-the-artist) and the PR.
 - **Small fixes and translations.** Open a PR directly. For behavior changes, include a reproduction or test.
 
-You can [preview and compare drafts](docs/development-tools/development-tools.md) in your browser without a terminal.
+You can [preview and compare drafts](docs/development-tools/development-tools.md) in your browser without a terminal. For tool changes, see [how MemePets reads animations](docs/architecture/README.md).
 
 ## Rights and credit
 

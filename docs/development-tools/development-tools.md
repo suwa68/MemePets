@@ -2,7 +2,7 @@
 
 [Back to the project](../../README.md) · **English** · [繁體中文](development-tools.zh-TW.md) · [日本語](development-tools.ja.md)
 
-[Download the whole project](https://api.github.com/repos/suwa68/inmu-codex-pet/zipball) and unzip it. Open the `previews` folder and double-click either HTML file. Both tools run in your browser without a terminal or server. Your files stay on your computer.
+[Download the whole project](https://api.github.com/repos/suwa68/MemePets/zipball) and unzip it. Open the `previews` folder and double-click either HTML file. Both tools run in your browser without a terminal or server. Your files stay on your computer.
 
 ## Preview one version
 

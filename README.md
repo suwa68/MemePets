@@ -1,8 +1,8 @@
-# INMU Codex Pet
+# MemePets
 
 **English** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
-An unofficial collection of SFW pixel-art pets for Codex Desktop, inspired by INMU memes.
+MemePets is an unofficial collection of pixel-art desktop pets inspired by internet memes. All animations are safe for work. Codex Desktop is the first supported platform.
 
 | Mac & Windows | Artist | Files |
 | --- | --- | --- |
@@ -16,6 +16,6 @@ An unofficial collection of SFW pixel-art pets for Codex Desktop, inspired by IN
 | :---: | :---: | :---: |
 | <img src="previews/yajuu-senpai/waiting.webp" width="112" alt="Wait on the sofa"> | <img src="previews/yajuu-senpai/running.webp" width="112" alt="Dance in a blue suit"> | <img src="previews/yajuu-senpai/review.webp" width="112" alt="Give a sidelong glance"> |
 
-[See all 9 animations](docs/designs/yajuu-senpai/README.md#all-9-animations) · [Developer tools](docs/development-tools/development-tools.md) · [Propose a pet](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet.yml) · [Contribute](CONTRIBUTING.md)
+[See all 9 animations](docs/designs/yajuu-senpai/README.md#all-9-animations) · [Developer tools](docs/development-tools/development-tools.md) · [Propose a pet](https://github.com/suwa68/MemePets/issues/new?template=new-pet.yml) · [Contribute](CONTRIBUTING.md)
 
 [Code and docs · MIT](LICENSE) · [Artwork · CC BY-NC 4.0](ASSETS-LICENSE.md)

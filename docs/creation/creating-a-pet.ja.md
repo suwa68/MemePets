@@ -6,7 +6,7 @@
 
 ## 1. キャラクターを提案する
 
-[新しいペットの提案フォーム](https://github.com/suwa68/inmu-codex-pet/issues/new?template=new-pet-ja.yml)に、特徴的なしぐさと未使用の ID を記入します。ID には半角英小文字と数字を使い、単語の間はハイフン 1 つで区切ります。[画像の利用条件](../../ASSETS-LICENSE.md)を確認できていない場合は、まず文章だけで提案してください。
+[新しいペットの提案フォーム](https://github.com/suwa68/MemePets/issues/new?template=new-pet-ja.yml)に、特徴的なしぐさと未使用の ID を記入します。ID には半角英小文字と数字を使い、単語の間はハイフン 1 つで区切ります。[画像の利用条件](../../ASSETS-LICENSE.md)を確認できていない場合は、まず文章だけで提案してください。
 
 公開の許可を得た[全身の試作画](character-design.ja.md)を添付します。**アニメーション制作はメンテナーが明確に承認してから始めてください。** [開発環境を準備](../contributing/CONTRIBUTING.ja.md#環境の準備とテスト)し、`feature/paper-fox` ブランチを作ります。
 
