@@ -18,4 +18,6 @@ MemePets is an unofficial collection of pixel-art desktop pets inspired by inter
 
 [See all 9 animations](docs/designs/yajuu-senpai/README.md#all-9-animations) · [Developer tools](docs/development-tools/development-tools.md) · [Propose a pet](https://github.com/suwa68/MemePets/issues/new?template=new-pet.yml) · [Contribute](CONTRIBUTING.md)
 
-[Code and docs · MIT](LICENSE) · [Artwork · CC BY-NC 4.0](ASSETS-LICENSE.md)
+MemePets is an unofficial, non-commercial fan project celebrating memes through pixel art and parody. The people depicted, owners of the original works and platform providers have no affiliation with the project and do not sponsor or endorse it. Third-party rights remain with their respective holders.
+
+[Code and docs · MIT](LICENSE) · [Artwork · CC BY-NC 4.0](ASSETS-LICENSE.md) · [Disclaimer](DISCLAIMER.md) · [Rights and removal requests](RIGHTS.md)

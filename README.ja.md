@@ -18,4 +18,6 @@ MemePets は、ネットミームをドット絵のデスクトップペット�
 
 [全9種類の動きを見る](docs/designs/yajuu-senpai/README.ja.md#全9種類の動き) · [開発ツール](docs/development-tools/development-tools.ja.md) · [新しいペットを提案](https://github.com/suwa68/MemePets/issues/new?template=new-pet-ja.yml) · [開発に参加](docs/contributing/CONTRIBUTING.ja.md)
 
-[コードと文書 · MIT](LICENSE) · [イラストとアニメーション · CC BY-NC 4.0](ASSETS-LICENSE.md)
+MemePets は、ドット絵とパロディでネットミームを楽しむ非公式・非営利のファンプロジェクトです。題材となった方々、原作の権利者、プラットフォーム提供者との提携関係はなく、協賛や公認も受けていません。第三者の権利はそれぞれの権利者に帰属します。
+
+[コードと文書 · MIT](LICENSE) · [イラストとアニメーション · CC BY-NC 4.0](ASSETS-LICENSE.md) · [免責事項](DISCLAIMER.md#日本語) · [権利に関する相談・削除依頼](RIGHTS.md#日本語)
