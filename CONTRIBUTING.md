@@ -10,7 +10,7 @@
 - **Existing pet.** Read its [design notes](docs/designs/) and discuss changes before redrawing approved art. Keep the original credit and describe edits in [`credits/<pet-id>.json`](docs/creation/creating-a-pet.md#3-credit-the-artist) and the PR.
 - **Small fixes and translations.** Open a PR directly. For behavior changes, include a reproduction or test.
 
-You can [preview and compare drafts](docs/development-tools/development-tools.md) in your browser without a terminal.
+You can [preview and compare drafts](docs/development-tools/development-tools.md) in your browser without a terminal. For tool changes, see [how MemePets reads animations](docs/architecture/README.md).
 
 ## Rights and credit
 

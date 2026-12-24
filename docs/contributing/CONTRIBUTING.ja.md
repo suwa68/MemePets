@@ -10,7 +10,7 @@
 - **既存のペット**　[デザインノート](../designs/)を読み、承認済みの絵を描き直す前にご相談ください。元のクレジットを残し、変更点を [`credits/<pet-id>.json`](../creation/creating-a-pet.ja.md#3-制作者のクレジットを記載する) と PR に記載します。
 - **小さな修正や翻訳**　直接 PR を送れます。動作を変更する場合は再現手順かテストを添えてください。
 
-ターミナルを開かずに、ブラウザーで[制作中の絵をプレビューして見比べる](../development-tools/development-tools.ja.md)こともできます。
+ターミナルを開かずに、ブラウザーで[制作中の絵をプレビューして見比べる](../development-tools/development-tools.ja.md)こともできます。ツールを変更する場合は、[MemePets がアニメーションを読み込む仕組み（英語）](../architecture/README.md)をご覧ください。
 
 ## 権利とクレジット
 

@@ -33,7 +33,7 @@ The table uses the [base frame timings](https://github.com/openai/skills/blob/ma
 
 In `review`, Yajuu Senpai holds the same expression in cells (8, 2) and (8, 3). Count both slots even though the poses match. See the [character notes](../designs/yajuu-senpai/README.md) for each action.
 
-After editing [`TIMING`](../../scripts/atlas.py), run `gallery` for each pet to refresh the WebPs, both offline tools, these tables and [marked numbers in design notes](../designs/README.md#english). Run `check` to verify the results. To update only the documentation, run `.venv/bin/python scripts/pet.py timing-docs`.
+After editing [`TIMING`](../../scripts/adapters/codex/atlas.py), run `gallery` for each pet to refresh the WebPs, both offline tools, these tables and [marked numbers in design notes](../designs/README.md#english). Run `check` to verify the results. To update only the documentation, run `.venv/bin/python scripts/pet.py timing-docs`.
 
 ## Directory layout
 

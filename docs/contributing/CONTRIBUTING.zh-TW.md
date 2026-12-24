@@ -10,7 +10,7 @@
 - **修改現有角色**　先讀[設計紀錄](../designs/)，重畫定稿前請先討論。保留原作者署名，在 [`credits/<pet-id>.json`](../creation/creating-a-pet.zh-TW.md#3-填寫作者署名) 和 PR 中說明修改內容。
 - **小幅修正或翻譯**　可以直接提交 PR。若改變工具行為，請附重現步驟或測試。
 
-用瀏覽器就能[預覽和比較草稿](../development-tools/development-tools.zh-TW.md)，不用開終端機。
+用瀏覽器就能[預覽和比較草稿](../development-tools/development-tools.zh-TW.md)，不用開終端機。想修改工具，可以先了解 [MemePets 如何讀取動畫（英文）](../architecture/README.md)。
 
 ## 授權與署名
 

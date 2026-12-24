@@ -33,7 +33,7 @@
 
 野獣先輩の `review` では、にらみを利かせるために (8, 2) と (8, 3) に同じ表情を入れています。絵が同じでも 2 コマとして数えます。各動作の詳細は[デザインノート](../designs/yajuu-senpai/README.ja.md)をご覧ください。
 
-[`TIMING`](../../scripts/atlas.py) を変更したら、ペットごとに `gallery` を実行します。WebP、両方のオフラインツール、各言語の表、[デザインノートで指定した数値](../designs/README.md#日本語)がまとめて更新されます。最後に `check` で確認します。文書だけを更新するには `.venv/bin/python scripts/pet.py timing-docs` を実行します。
+[`TIMING`](../../scripts/adapters/codex/atlas.py) を変更したら、ペットごとに `gallery` を実行します。WebP、両方のオフラインツール、各言語の表、[デザインノートで指定した数値](../designs/README.md#日本語)がまとめて更新されます。最後に `check` で確認します。文書だけを更新するには `.venv/bin/python scripts/pet.py timing-docs` を実行します。
 
 ## フォルダー構成
 
