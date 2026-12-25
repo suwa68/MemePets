@@ -14,4 +14,10 @@ If you change the animation, add a note such as “Updated the waving gesture by
 
 ## Scope
 
-The [MIT license](LICENSE) covers code, documentation text and translations. Artwork in those files retains the license above. Each contributor retains their rights in their work. This fan project can license only the rights its contributors hold. The license does not cover private reference material, third-party characters as such, trademarks or anyone's likeness. Other rights and legal exceptions may apply.
+The [MIT license](LICENSE) covers code, documentation text and translations. Artwork in those files retains the license above. Contributors retain their rights and grant only the rights they can license in their own pixel art and animation.
+
+The artwork license does not cover private reference material or grant rights in third-party characters, source works or trademarks. It does not grant anyone else's privacy or publicity rights, including rights in a person's name or likeness. Using AI to generate or edit artwork does not establish third-party permission.
+
+Before reusing a pet, check whether your intended use requires separate permission. Legal exceptions and limitations may apply. The license gives you no basis to suggest that anyone depicted took part in or endorsed MemePets or your use of the artwork.
+
+See the [disclaimer](DISCLAIMER.md) or [request a correction or removal](RIGHTS.md).
