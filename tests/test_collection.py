@@ -13,11 +13,13 @@ from zipfile import ZipFile
 
 from PIL import Image
 
+from scripts.adapters.codex.package import viewer_entry
 from scripts.atlas import TIMING, V2_STATES
 from scripts.collection import INDEX_TAG, SPEC_TAG, collection_pages, design_record, read_credit
 from scripts.contract import BEGIN, END, contract_updates, timing_rows
 
 ROOT = Path(__file__).resolve().parents[1]
+CC_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
 
 
 class PublicListingsTests(unittest.TestCase):
@@ -62,6 +64,9 @@ class CollectionTests(unittest.TestCase):
                      "credits/yajuu-senpai.json"):
             (self.root / name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / name, self.root / name)
+        # Only Yajuu Senpai is copied, even when the published pickers list more pets.
+        for page, html in collection_pages(self.root).items():
+            page.write_text(html, encoding="utf-8")
         self.home = self.root / "isolated-home"
 
     def cli(self, *args, success=True):
@@ -107,7 +112,7 @@ class CollectionTests(unittest.TestCase):
 
     def test_required_credit_fields_and_invalid_values(self):
         self.write_credit()
-        self.assertEqual(read_credit(self.root, self.pet_id), self.credit)
+        self.assertEqual(read_credit(self.root, self.pet_id), self.credit | {"licenseUrl": CC_URL})
         for field in ("artist", "source", "license"):
             with self.subTest(missing=field), self.assertRaises(ValueError):
                 partial = {k: v for k, v in self.credit.items() if k != field}
@@ -116,11 +121,47 @@ class CollectionTests(unittest.TestCase):
         for field, value in [
             ("artist", "  "), ("artist", False), ("source", ""), ("source", ["source"]),
             ("license", "MIT"), ("license", "CC BY-NC 4.0 "), ("license", None),
+            ("licenseUrl", ""), ("licenseUrl", False), ("licenseUrl", "https://example.org/terms"),
             ("changes", 1), ("changes", "\t"), ("unexpected", "extra"),
         ]:
             with self.subTest(field=field), self.assertRaises(ValueError):
                 self.write_credit(**{field: value})
                 read_credit(self.root, self.pet_id)
+
+    def test_custom_license_requires_a_name_and_https_terms(self):
+        terms = {"license": "Artist terms · 個別授權", "licenseUrl": "https://example.org/terms#art"}
+        self.write_credit(**terms)
+        self.assertEqual(read_credit(self.root, self.pet_id), self.credit | terms)
+        for name in ("", " ", " Artist terms", "Terms\nOther", "CC BY-NC 4.0 "):
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, "license"):
+                self.write_credit(**(terms | {"license": name}))
+                read_credit(self.root, self.pet_id)
+        for url in ("", 42, None, CC_URL, "terms.md", "//example.org", "https://",
+                    "http://example.org/terms", "javascript:alert(1)", "file:///terms",
+                    "https://name@example.org", "https://example.org:99999", "https://[bad",
+                    "https://localhost", "https://127.0.0.1/terms", "https://example..org/terms",
+                    "https://example.org/a b", "https://example.org/\nterms", "https://example.org\\path"):
+            with self.subTest(url=url), self.assertRaisesRegex(ValueError, "licenseUrl|reserved"):
+                self.write_credit(license=terms["license"], licenseUrl=url)
+                read_credit(self.root, self.pet_id)
+
+    def test_legacy_credit_resolves_without_rewriting_or_leaking_to_local_files(self):
+        self.copy_checkout()
+        package = self.root / "pets/yajuu-senpai"
+        path = self.root / "credits/yajuu-senpai.json"
+        legacy = json.loads(path.read_text(encoding="utf-8"))
+        legacy.pop("licenseUrl", None)
+        original = json.dumps(legacy).encode("utf-8")
+        path.write_bytes(original)
+        self.cli("check")
+        self.assertEqual(viewer_entry(self.root, package)["licenseUrl"], CC_URL)
+        self.cli("package", package)
+        with ZipFile(self.root / "output/yajuu-senpai.zip") as archive:
+            self.assertIn(CC_URL, archive.comment.decode("utf-8"))
+        self.assertEqual(path.read_bytes(), original)
+        local = self.root / "local" / package.name
+        shutil.copytree(package, local)
+        self.assertEqual(set(viewer_entry(self.root, local)), {"id", "name"})
 
     def test_credit_requires_a_regular_file_and_unambiguous_fields(self):
         with self.assertRaises(ValueError):
@@ -152,11 +193,15 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(archive.read(f"{package.name}/{name}"), original)
                 self.assertEqual((package / name).read_bytes(), original)
             comment = archive.comment.decode("utf-8")
-            for value in ("野獣先輩", "suwa68", "CC BY-NC 4.0",
-                          "https://creativecommons.org/licenses/by-nc/4.0/"):
+            for value in ("野獣先輩", "suwa68", credit["source"], "CC BY-NC 4.0", CC_URL):
                 self.assertIn(value, comment)
         self.assertFalse(self.home.exists())
         original = path.read_bytes()
+        credit["changes"] = "改" * 22000
+        (self.root / "credits/yajuu-senpai.json").write_text(json.dumps(credit), encoding="utf-8")
+        for args in (("check",), ("package", package)):
+            self.assertIn("ZIP comment limit", self.cli(*args, success=False).stderr)
+        self.assertEqual(path.read_bytes(), original)
         (self.root / "credits/yajuu-senpai.json").unlink()
         self.cli("package", package, success=False)
         self.assertEqual(path.read_bytes(), original)
@@ -342,7 +387,8 @@ class CollectionTests(unittest.TestCase):
         design.mkdir()
         (design / "README.zh-TW.md").write_text("# 測試狐", encoding="utf-8")
         artist = "Artist </script> & Artist B"
-        self.write_credit(artist=artist, changes="Revised wave")
+        terms = {"license": "Artist terms", "licenseUrl": "https://example.org/fox#terms"}
+        self.write_credit(artist=artist, changes="Revised wave", **terms)
         self.cli("assemble", frames, package / "spritesheet.webp")
         self.cli("check", success=False)  # Missing gallery
         self.cli("gallery", package)
@@ -354,16 +400,17 @@ class CollectionTests(unittest.TestCase):
         by_id = {entry["id"]: entry for entry in entries}
         self.assertEqual(set(by_id), {"yajuu-senpai", self.pet_id})
         self.assertEqual(by_id["yajuu-senpai"]["author"], "suwa68")
+        self.assertEqual(by_id["yajuu-senpai"]["licenseUrl"], CC_URL)
         self.assertEqual(by_id[self.pet_id], {
             "id": self.pet_id, "name": manifest["displayName"],
-            "author": artist, "changes": "Revised wave",
+            "author": artist, "source": self.credit["source"], "changes": "Revised wave", **terms,
         })
         for name in ("index.html", "compare.html"):
             with self.subTest(name=name):
                 page = self.root / "previews" / name
                 original = page.read_text(encoding="utf-8")
                 self.assertEqual(json.loads(original.split(INDEX_TAG)[1].split("</script>")[0]), entries)
-                page.write_text(original.replace("Revised wave", "Outdated wave"), encoding="utf-8")
+                page.write_text(original.replace(terms["licenseUrl"], CC_URL), encoding="utf-8")
                 self.assertIn(name, self.cli("check", success=False).stderr)
                 page.write_text(original, encoding="utf-8")
         tools = self.root / "previews/tools.js"
@@ -381,6 +428,7 @@ class CollectionTests(unittest.TestCase):
         self.assertIn("img-src data: blob:", policy)
         self.assertNotIn("'self'", policy)
         self.assertNotIn("suwa68", html)
+        self.assertNotIn(CC_URL, html)
         self.assertNotIn(artist, html)
         self.assertEqual(json.loads(html.split(INDEX_TAG)[1].split("</script>")[0]), [by_id[self.pet_id]])
         self.assertIn("Revised wave", html)
@@ -391,9 +439,10 @@ class CollectionTests(unittest.TestCase):
             self.assertCountEqual(archive.namelist(), names)
             self.assertEqual(json.loads(archive.read(names[0])), manifest)
             comment = archive.comment.decode("utf-8")
-            for value in (manifest["displayName"], artist, "CC BY-NC 4.0",
-                          "https://creativecommons.org/licenses/by-nc/4.0/", "Revised wave"):
+            for value in (manifest["displayName"], artist, self.credit["source"], *terms.values(), "Revised wave"):
                 self.assertIn(value, comment)
+            self.assertNotIn("CC BY-NC", comment)
+            self.assertNotIn(CC_URL, comment)
             self.assertNotIn("suwa68", comment)
         self.assertFalse(self.home.exists())
         self.cli("install", package)

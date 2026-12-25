@@ -14,9 +14,15 @@ You can [preview and compare drafts](docs/development-tools/development-tools.md
 
 ## Rights and credit
 
-Read the [code of conduct](CODE_OF_CONDUCT.md). You retain your rights. By submitting, you confirm you can share code, documentation and translations under [MIT](LICENSE) and finished sheets and previews, including edits, under [CC BY-NC 4.0](ASSETS-LICENSE.md).
+Read the [code of conduct](CODE_OF_CONDUCT.md). You retain your rights. Contribute code, documentation and translations under [MIT](LICENSE). For each pet, confirm that you can adapt the source and distribute the finished sheet, previews and edits under the [artwork terms](ASSETS-LICENSE.md) in its credit file. Design approval is separate from permission to publish.
 
-Use original or authorized SFW art. Confirm adaptation and redistribution rights separately from design approval. If unsure, propose the idea in text only. Keep references, permissions, correspondence, prompts and working files private. Never upload original footage or recreate a real person's likeness.
+Use only original or authorized artwork that is safe for work. The same review applies to new and existing pets, including Yajuu Senpai. Existing licenses remain in effect.
+
+- **Original characters and original animal memes** default to CC BY-NC 4.0 when you hold all necessary rights.
+- **Third-party characters** must follow the rights holder's terms. For any alternative license, request maintainer review and link to the public terms in the credit file.
+- **Stylized memes inspired by real people** need individual review. [Ask how to contact a maintainer privately](RIGHTS.md) to confirm the basis for adaptation and publication. Never recreate a real person's likeness.
+
+**If rights are unclear, propose the idea in text only.** Keep references, permission records, correspondence, prompts and working files private. Do not upload photos or footage of real people, deepfakes, personal information or sexual, degrading or harassing content.
 
 ## Set up and test
 

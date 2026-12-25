@@ -59,7 +59,8 @@ read the sheet when you need the full set.
   in that adapter. The [shared tools](../../scripts/core/) accept other frame
   sizes and action names. [The core test](../../tests/test_core.py) shows a
   custom action with its own timing.
-- Keep experimental exports under `build/`. Use the existing
-  [artwork credits](../../credits/) and [license](../../ASSETS-LICENSE.md)
-  when distributing artwork. The current collection check and offline
+- Keep experimental exports under `build/`. Read each pet's
+  [artwork credit](../../credits/) with [`read_credit`](../../scripts/core/collection.py)
+  and carry its [license](../../ASSETS-LICENSE.md) into the export.
+  The current collection check and offline
   pickers still list the Codex packages in `pets/`.

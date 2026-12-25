@@ -85,6 +85,7 @@ label { gap:6px; font-size:13px; cursor:pointer }
 footer { padding-top:14px; border-top:1px solid var(--line); font-size:12px }
 kbd { background:white; padding:2px 5px; border:1px solid var(--line); border-radius:4px }
 #credit { overflow-wrap:anywhere }
+#credit span[title] { cursor:help; text-decoration:underline dotted; text-underline-offset:3px }
 a { color:var(--accent) }
 #message { color:#9d2f26; background:#fff1ed; border:1px solid #ffd2c5; padding:12px; border-radius:8px; overflow-wrap:anywhere }
 #message:empty { display:none }

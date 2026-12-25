@@ -20,4 +20,4 @@ MemePets 是把各地網路迷因做成像素桌寵的非官方專案。所有�
 
 MemePets 是以像素畫和戲仿手法詮釋網路迷因的非官方、非商業性同人專案。專案與相關人物、原作權利人及平台業者沒有官方合作關係，也未獲其贊助或背書。第三方權利仍歸各權利人所有。
 
-[程式碼與文件 · MIT](LICENSE) · [美術 · CC BY-NC 4.0](ASSETS-LICENSE.md) · [免責聲明](DISCLAIMER.md#繁體中文) · [權利申訴與移除請求](RIGHTS.md#繁體中文)
+[程式碼與文件 · MIT](LICENSE) · [各角色美術授權](ASSETS-LICENSE.md) · [免責聲明](DISCLAIMER.md#繁體中文) · [權利申訴與移除請求](RIGHTS.md#繁體中文)
