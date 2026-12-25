@@ -55,13 +55,16 @@
 {
   "artist": "Artist Name",
   "source": "Original pixel art based on the artist's own origami fox design.",
-  "license": "CC BY-NC 4.0"
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
 }
 ```
 
+`licenseUrl` を省略できるのは `CC BY-NC 4.0` の場合だけです。それ以外の条件を使う場合は、権利者の許諾を得てメンテナーに確認を依頼してください。`license` にはライセンス名、`licenseUrl` には利用条件を公開している HTTPS ページの固定リンクを記入します。認証情報は含めません。ツールはオフラインでリンクの形式を検査し、メンテナーが許諾の範囲を確認します。
+
 改変した場合は原作と作者を明記し、必要な権利表示を残します。`"changes": "River redrew the waving gesture."` のように、誰が何を変更したかを記録してください。非公開の参考資料は含めません。
 
-- [コントリビューター一覧](../../CONTRIBUTORS.md)に制作者名とクレジットファイルへのリンクを追加します。プロフィールのリンクも任意で掲載できます。
+- [コントリビューター一覧](../../CONTRIBUTORS.md)に制作者名と、クレジットファイル、ライセンスへのリンクを追加します。プロフィールのリンクも任意で掲載できます。
 - `docs/designs/paper-fox/README.md` に[短いデザインノート](../designs/README.md#日本語)を書きます。
 - いずれか 1 言語の [README](../../README.ja.md) にペット名と制作者名を載せ、`pets/paper-fox/` と同じ言語のインストール手順にリンクします。手順にはフォルダー名と表示名を明記します。
 
@@ -84,7 +87,7 @@
 
 - `.venv/bin/python scripts/pet.py validate pets/paper-fox` でこのペットだけを検証します。
 - `.venv/bin/python scripts/pet.py preview pets/paper-fox` で単独で開けるプレーヤーを `build/paper-fox.html` に書き出します。
-- `.venv/bin/python scripts/pet.py package pets/paper-fox` で本体の 2 ファイルを ZIP にまとめます。共有する際は ZIP のコメントにあるクレジットと[ライセンスへのリンク](../../ASSETS-LICENSE.md)を残してください。
+- `.venv/bin/python scripts/pet.py package pets/paper-fox` で本体の 2 ファイルを ZIP にまとめます。共有する際は ZIP のコメントにある制作者名、出典、ライセンス名、利用条件へのリンク、変更履歴を残してください。
 
 </details>
 

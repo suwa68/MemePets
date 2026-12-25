@@ -55,13 +55,16 @@ Create `credits/paper-fox.json` with the artist's public name, the artwork sourc
 {
   "artist": "Artist Name",
   "source": "Original pixel art based on the artist's own origami fox design.",
-  "license": "CC BY-NC 4.0"
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
 }
 ```
 
+Only `CC BY-NC 4.0` can omit `licenseUrl`. For other terms, confirm the rights holder's permission and get maintainer review. Set `license` to the public name of the terms and `licenseUrl` to their HTTPS page. Use a stable link without credentials. The tools check the link format offline. A maintainer must verify what the terms allow.
+
 For adaptations, credit the original work, retain required notices and add `"changes": "River redrew the waving gesture."` with the actual edits and contributor. Keep private references out of the file.
 
-- Link the credit file from [Contributors](../../CONTRIBUTORS.md). Optional artist profiles go there.
+- Link the credit file and license from [Contributors](../../CONTRIBUTORS.md). Optional artist profiles go there.
 - Add a [short design note](../designs/README.md#english) in `docs/designs/paper-fox/README.md`.
 - In one [project README](../../README.md), list the pet and artist. Link to `pets/paper-fox/` and installation instructions in the same language. Give the folder and display names in those instructions.
 
@@ -84,7 +87,7 @@ Inspect each loop and any motion warnings in the [offline viewer](../../previews
 
 - `.venv/bin/python scripts/pet.py validate pets/paper-fox` checks just this package.
 - `.venv/bin/python scripts/pet.py preview pets/paper-fox` creates a standalone player at `build/paper-fox.html`.
-- `.venv/bin/python scripts/pet.py package pets/paper-fox` creates a two-file install ZIP. Keep the credit in its comment and the [license link](../../ASSETS-LICENSE.md) when sharing.
+- `.venv/bin/python scripts/pet.py package pets/paper-fox` creates a two-file install ZIP. The ZIP comment includes the artist, source, license, terms link and any changes. Preserve it when sharing.
 
 </details>
 

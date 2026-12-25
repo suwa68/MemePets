@@ -55,13 +55,16 @@
 {
   "artist": "Artist Name",
   "source": "Original pixel art based on the artist's own origami fox design.",
-  "license": "CC BY-NC 4.0"
+  "license": "CC BY-NC 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
 }
 ```
 
+只有 `CC BY-NC 4.0` 可省略 `licenseUrl`。採用其他條款時，請先取得權利人許可並交由維護者審查。在 `license` 填寫公開的授權名稱，`licenseUrl` 填寫穩定、不含帳密的 HTTPS 條款連結。工具只會離線檢查連結格式，實際授權範圍由維護者確認。
+
 改作時，請註明原作與作者、保留必要的授權聲明，並用 `changes` 記錄修改者與內容，例如 `"changes": "River redrew the waving gesture."`。請勿附上私人參考素材。
 
-- 將作者和署名檔連結加入[貢獻者名單](../../CONTRIBUTORS.md)。作者的個人頁面連結可選填在此處。
+- 在[貢獻者名單](../../CONTRIBUTORS.md)列出作者，附上署名檔及授權連結。作者的個人頁面連結可選填在此處。
 - 在 `docs/designs/paper-fox/README.md` 寫一份[簡短的設計紀錄](../designs/README.md#繁體中文)。
 - 選一種語言的[專案 README](../../README.zh-TW.md)，加入角色和作者，連到 `pets/paper-fox/` 和同語言的安裝說明。安裝說明要寫明資料夾名稱和桌寵顯示名稱。
 
@@ -84,7 +87,7 @@
 
 - `.venv/bin/python scripts/pet.py validate pets/paper-fox` 單獨檢查這個角色套件。
 - `.venv/bin/python scripts/pet.py preview pets/paper-fox` 匯出可獨立開啟的播放器 `build/paper-fox.html`。
-- `.venv/bin/python scripts/pet.py package pets/paper-fox` 將兩個安裝用檔案打包成 ZIP。分享時請保留 ZIP 註解中的署名和[授權連結](../../ASSETS-LICENSE.md)。
+- `.venv/bin/python scripts/pet.py package pets/paper-fox` 將兩個安裝用檔案打包成 ZIP。分享時請保留 ZIP 註解中的作者、來源、授權名稱、條款連結與修改紀錄。
 
 </details>
 

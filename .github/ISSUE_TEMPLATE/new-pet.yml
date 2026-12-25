@@ -7,9 +7,9 @@ body:
       value: |
         Choose one language for your proposal and PR. English, Traditional Chinese and Japanese are all welcome.
         Start with an idea. You can add a static design to this issue later.
-        Share only work you created or have permission to adapt and share.
-        Never post original references, permission records or private information.
-        Do not recreate a real person's likeness.
+        Share only original or authorized artwork that is safe for work. Never post references, permission records or private details.
+        Maintainers review stylized memes inspired by real people case by case. Keep supporting evidence private.
+        Never recreate a real person's likeness or upload their photos or footage. No deepfakes or sexual, degrading or harassing content.
   - type: input
     id: character
     attributes:
@@ -30,7 +30,8 @@ body:
       label: Artist, source and rights
       description: |
         Give the artist's public credit, describe the source and list any changes.
-        Explain what permits adaptation and redistribution under CC BY-NC 4.0.
+        Name the proposed license and explain what permits adaptation and redistribution of the sheet and previews.
+        Original work defaults to CC BY-NC 4.0. For other terms, link to the public license for review.
         If anything is unresolved, describe the gap and keep the proposal text-only.
     validations:
       required: true

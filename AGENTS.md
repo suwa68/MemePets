@@ -21,7 +21,9 @@
   Wait for explicit maintainer approval before animating. Preserve identity,
   scale and continuity. Visual approval and permission to publish are separate.
 - Code, documentation text and translations use MIT. Finished artwork and
-  previews use CC BY-NC 4.0. Keep artist, source and license in credits/<pet-id>.json.
+  previews default to CC BY-NC 4.0. Keep artist, source and license in
+  credits/<pet-id>.json. Other terms require maintainer review, rights
+  holder permission and a public HTTPS licenseUrl. Preserve prior grants.
   Note modifications in changes. Keep artist profile links in CONTRIBUTORS.md.
   Check staged filenames, attribution and license scope before committing.
 - Check the installed Desktop hatch-pet contract before changing formats.
