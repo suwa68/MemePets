@@ -1,11 +1,13 @@
 // Optional offline checks for the local HTML tools. See CONTRIBUTING.md.
 const assert = require("node:assert/strict");
+const { readFileSync } = require("node:fs");
 const path = require("node:path");
 const { pathToFileURL } = require("node:url");
 const { chromium } = require("playwright");
 
 const root = path.resolve(__dirname, "..");
 const viewer = path.join(root, "previews/index.html");
+const compare = path.join(root, "previews/compare.html");
 const example = path.join(root, "previews/yajuu-senpai/running.webp");
 
 async function check(browser) {
@@ -52,6 +54,10 @@ async function check(browser) {
   assert.equal(await text("#message"), "");
   assert.equal(await page.locator("#states button:visible").count(), 9);
   assert.match(await text("#credit"), /suwa68/);
+  const license = page.locator("#credit a");
+  const ccUrl = "https://creativecommons.org/licenses/by-nc/4.0/";
+  assert.equal(await license.textContent(), "CC BY-NC 4.0");
+  assert.equal(await license.getAttribute("href"), ccUrl);
   assert.equal(await text("#toggle"), "Play");
   assert.match(await text("#timing"), /1680 ms/);
   await page.selectOption("#speed", "sheet");
@@ -111,6 +117,7 @@ async function check(browser) {
   assert.equal(await text("#state"), "Prototype");
   assert.equal(await page.locator("#toggle").isDisabled(), true);
   assert.doesNotMatch(await text("#credit"), /suwa68/);
+  assert.equal(await license.count(), 0);
   await open("#file", await tile("v2.png", 1536, 2288, "purple"));
   await state("look");
   assert.equal(await page.locator("#strip button").count(), 16);
@@ -126,7 +133,7 @@ async function check(browser) {
   assert.equal(await text("#timing"), "Neutral pose");
   await page.clock.resume();
 
-  await page.goto(pathToFileURL(path.join(root, "previews/compare.html")).href);
+  await page.goto(pathToFileURL(compare).href + "#yajuu-senpai");
   await ready();
   assert.deepEqual(JSON.parse(await text("#animation-spec")).timing, timing);
   await open("#file-b", example);
@@ -152,6 +159,31 @@ async function check(browser) {
   await page.selectOption("#source-a", "yajuu-senpai");
   await ready();
   assert.match(await text("#credit"), /suwa68/);
+
+  // Reuse a single sheet for temporary credit records without publishing test pets.
+  const entries = await text("#pet-list");
+  const sample = JSON.parse(entries).find(p => p.id === "yajuu-senpai");
+  const other = { id: "other", name: "Other", author: "River", source: "Original test art",
+    license: "Artist terms", licenseUrl: "https://example.org/terms", changes: "Revised <wave>" };
+  const invalid = { ...other, id: "invalid", licenseUrl: "javascript:void(0)" };
+  const sheet = path.join(root, "pets/yajuu-senpai/spritesheet.webp");
+  await page.evaluate(url => { window.embedded = url; }, pathToFileURL(sheet).href);
+  const template = readFileSync(compare, "utf8").replaceAll("\r\n", "\n");
+  await page.setContent(template.replace(entries, () => JSON.stringify([sample, other, invalid])));
+  await ready();
+  await page.selectOption("#source-b", "other");
+  await ready();
+  assert.match(await text("#credit"), /A · Art by suwa68 .* B · Art by River · Artist terms · Revised <wave>/);
+  assert.deepEqual(await license.evaluateAll(links => links.map(a => a.href)), [ccUrl, other.licenseUrl]);
+  assert.equal(await page.locator("#credit span").last().getAttribute("title"), other.source);
+  await responsive();
+  await open("#file-a", red);
+  assert.equal(await license.getAttribute("href"), other.licenseUrl);
+  assert.doesNotMatch(await text("#credit"), /suwa68/);
+  await page.selectOption("#source-b", "invalid");
+  await ready();
+  assert.equal(await license.count(), 0);
+  assert.match(await text("#credit"), /Artist terms/);
   assert.deepEqual(errors, []);
 }
 

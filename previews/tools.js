@@ -293,18 +293,28 @@ function choose(i, burst = false) {
   render();
 }
 
+function licenseLabel(pet) {
+  if (!/^https:\/\//i.test(pet.licenseUrl)) return pet.license;
+  const link = document.createElement("a");
+  link.href = pet.licenseUrl;
+  if (!link.hostname || link.username || link.password) return pet.license;
+  link.textContent = pet.license;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+}
+
 function updateCredit() {
   const container = $("credit");
   container.textContent = "Local files only";
   sources.forEach((source,i) => {
     const pet = source?.pet;
     if (!pet?.author) return;
-    const link = document.createElement("a");
-    link.href = "https://creativecommons.org/licenses/by-nc/4.0/";
-    link.textContent = "CC BY-NC 4.0";
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    container.append(" · " + (compare ? (i ? "B" : "A") + " · " : "") + "Art by " + pet.author + " · ", link);
+    const artist = document.createElement("span");
+    artist.textContent = "Art by " + pet.author;
+    if (pet.source) artist.title = pet.source;
+    container.append(" · " + (compare ? (i ? "B" : "A") + " · " : ""), artist);
+    if (pet.license) container.append(" · ", licenseLabel(pet));
     if (pet.changes) container.append(" · " + pet.changes);
   });
 }

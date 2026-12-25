@@ -7,7 +7,7 @@ if not __package__:
     import _bootstrap  # Support direct use from the scripts directory.
 
 from scripts.adapters.codex.atlas import STATES, animation_spec, validate_package
-from scripts.adapters.codex.package import viewer_entry
+from scripts.adapters.codex.package import archive_comment, viewer_entry
 from scripts.core.collection import (
     ART_LICENSE, DESIGN_FILES, LICENSE_URL, design_files, design_record, read_credit,
 )
@@ -57,6 +57,7 @@ def collection_pages(root: Path, *, check=False) -> dict[Path, str]:
         entries.append(entry)
         if not check:
             continue
+        archive_comment(entry)
         for warning in validate_package(package):
             print(f"{package.name}: {warning}")
         directory = root / "previews" / package.name
